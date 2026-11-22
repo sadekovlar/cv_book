@@ -219,7 +219,8 @@ def main():
     ap.add_argument('--show', action='store_true', help='показывать окна cv2.imshow')
     args = ap.parse_args()
 
-    paths = sorted(glob.glob(os.path.join(args.input, '*.jpg')))
+    paths = sorted(p for ext in ('jpg', 'jpeg', 'png', 'JPG', 'JPEG', 'PNG')
+                   for p in glob.glob(os.path.join(args.input, f'*.{ext}')))
     assert len(paths) >= 2, f'Нет изображений в {args.input}'
     images = [cv2.resize(cv2.imread(p), None, fx=args.scale, fy=args.scale,
                          interpolation=cv2.INTER_AREA) for p in paths]
