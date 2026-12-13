@@ -354,3 +354,7 @@ cython_debug/
 
 # клон magicleap/SuperPointPretrainedNetwork
 Module_4b/SuperPointPretrainedNetwork/
+
+# веса и прогоны YOLO
+weights/
+runs/

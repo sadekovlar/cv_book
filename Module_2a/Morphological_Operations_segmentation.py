@@ -20,7 +20,7 @@ def segmentation(img):
 
     # нахождение контура прямоугольника
     ret, thresh = cv2.threshold(gray, 127, 255, 0)
-    _, contours, hierarchy = cv2.findContours(thresh, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)
+    contours, hierarchy = cv2.findContours(thresh, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)
 
     # нахождение внешних контуров
     external_contours = []

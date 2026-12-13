@@ -43,6 +43,8 @@
         - Camera Pose estimation by line
 - Module 5c Area detector. Segmentattion mapping
         - Graph base segmentation
+- Module 6 Detection
+        - Fruit on a scale: open fruit, then fruit in a bag
 
 ## Data
 
@@ -50,8 +52,11 @@ link for data <https://cloud.mail.ru/public/abmx/Li8kWSVrU>
 
 ## Requirements
 
-python 3.9
-opencv 3.4.9
+python 3.9–3.11
+opencv 4.6 or newer
+ultralytics 8.3 or newer (module 6, brings PyTorch)
+
+Список для pip: `requirements.txt`
 
 ## Installation
 

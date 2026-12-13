@@ -11,7 +11,8 @@ packages    = [
 [tool.poetry.dependencies]
 python        = "^3.9, <3.12"
 srccam        = { path = "./srccam", develop = true }
-opencv-python = "^3.4.9"
+opencv-python = "^4.6.0"
+ultralytics     = "^8.3.0"
 pyyaml        = "^6.0"
 matplotlib    = "^3.6.3"
 pandas        = "^1.5.3"

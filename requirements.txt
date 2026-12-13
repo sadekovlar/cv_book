@@ -1,0 +1,10 @@
+# Курс и модули 6–8. Python 3.9–3.11.
+# OpenCV 4 нужен пакету ultralytics. На Mac с Apple Silicon torch считает на Metal.
+opencv-python>=4.6,<5
+ultralytics>=8.3
+numpy>=1.24
+PyYAML>=6
+matplotlib>=3.6
+pandas>=1.5
+requests>=2.28
+pytest>=7.2
